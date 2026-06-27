@@ -1,0 +1,17 @@
+{
+  "name": "randki-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsc && node dist/bot.js"
+  },
+  "dependencies": {
+    "@types/node": "^20.0.0",
+    "dotenv": "^17.4.2",
+    "playwright": "^1.44.0",
+    "typescript": "^5.4.0"
+  },
+  "devDependencies": {
+    "@types/dotenv": "^6.1.1"
+  }
+}

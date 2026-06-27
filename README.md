@@ -1,0 +1,1 @@
+Masowe wysyłanie wiadomości na [randki.org](https://randki.org/)
